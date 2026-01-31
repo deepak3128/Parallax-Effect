@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #001510;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      height: 100vh;
+      background: url('hero-image.jpg') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      color: #59cbb4;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .section {
+      padding: 80px 100px;
+    }
+
+    .section h2 {
+      font-size: 2.5em;
+      color: #59cbb4;
+      margin-bottom: 30px;
+    }
+
+    .section p {
+      font-size: 1.1em;
+      line-height: 1.8;
+      color: #c7f5ee;
+      max-width: 800px;
+    }
+
+    /* About */
+    #about {
+      background-color: #00231b;
+    }
+
+    /* Projects */
+    #projects {
+      background-color: #003329;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .project-card {
+      background-color: #004d3e;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card h3 {
+      color: #59cbb4;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 1em;
+      color: #e0f7f4;
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #001c17;
+      padding: 30px 100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      font-size: 1.1em;
+    }
+
+    .social-icons a {
+      margin-left: 20px;
+    }
+
+    .social-icons img {
+      width: 28px;
+      height: 28px;
+      filter: brightness(0) invert(1);
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.2);
+      filter: brightness(0) invert(0.6);
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .section {
+        padding: 60px 30px;
+      }
+      footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+      }
+      .social-icons a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero / Intro -->
+  <header>
+    <h1>Hi, I'm Deepak — a Passionate Developer</h1>
+  </header>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a self-driven developer with a love for turning ideas into reality through code. Whether it’s crafting beautiful frontends or building intelligent AI tools, I’m always learning and experimenting. I enjoy working on real-world projects that solve problems and bring joy to users.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Parallax Portfolio Website</h3>
+        <p>A creative landing page using parallax effects with HTML, CSS, and JavaScript. Smooth scrolling and immersive animations included.</p>
+      </div>
+      <div class="project-card">
+        <h3>Photography Gallery</h3>
+        <p>Responsive gallery showcasing my work in portraits, landscapes, and event photography with filterable categories.</p>
+      </div>
+      <div class="project-card">
+        <h3>AI Video Editor (SmartClip)</h3>
+        <p>Built with FastAPI + React, this tool auto-generates captions, trims scenes, and resizes videos for social platforms.</p>
+      </div>
+      <div class="project-card">
+        <h3>Google Play Store Dashboard</h3>
+        <p>Power BI dashboard using SQL & Python to uncover insights from Google Play Store data and app performance trends.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-left">
+      <p>Connect with me</p>
+    </div>
+    <div class="social-icons footer-right">
+      <a href="mailto:you@example.com" target="_blank"><img src="email-icon.png" alt="Email"></a>
+      <a href="https://github.com/yourgithub" target="_blank"><img src="github-icon.png" alt="GitHub"></a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="linkedin-icon.png" alt="LinkedIn"></a>
+      <a href="https://twitter.com/yourhandle" target="_blank"><img src="twitter-icon.png" alt="Twitter"></a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f9f9f9;
+    min-height: 100vh;
+    overflow-x:hidden;
+}
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 2em;
+     color: #359381;
+     pointer-events: none;
+     margin-right: 270px;
+
+}
+
+.navigation a{
+    text-decoration: none;
+    color: #359381;
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin: 0 10px;
+    font-weight: 600;
+}
+
+.navigation a:hover, .navigation a.active{
+    background:#359381;
+    color: #fff;
+}
+
+.parallax{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+
+#text {
+    position: absolute;
+    font-size: 5em;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0,0,0,.2);
+
+}
+
+.parallax img{
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ pointer-events: none ;    
+}
+
+.sec{
+    position: relative;
+    background: #003329;
+    padding: 100px;
+}
+
+.sec h2{
+    font-size:3em;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.sec p{
+    font-size: 1em;
+    color: #fff;
+    font-weight:300;
+}
+
+.parallax img,
+#text {
+    will-change: transform;
+}
+
+/* About Section Styling */
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about-text {
+    flex: 1 1 60%;
+}
+
+.about-text h2 {
+    font-size: 3em;
+    color: #359381;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    font-weight: 300;
+}
+
+.about-image {
+    flex: 1 1 35%;
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 250px;
+    border-radius: 50%;
+    border: 4px solid #359381;
+}
+
+/* Contact Icons Styling */
+.contact h2 {
+    font-size: 3em;
+    color: #359381;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.social-icons a img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+    filter: brightness(0) invert(1); /* makes icons white for dark bg */
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+    filter: brightness(0) invert(0.7); /* subtle hover effect */
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
+    background-color: #003329;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    flex-wrap: wrap;
+}
+
+.footer-left p {
+    font-size: 1.1em;
+    font-weight: 400;
+    color: #fff;
+}
+
+.footer-right a img {
+    width: 28px;
+    height: 28px;
+    margin-left: 20px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footer-right a img:hover {
+    transform: scale(1.2);
+    filter: brightness(0) invert(0.7);
+}
